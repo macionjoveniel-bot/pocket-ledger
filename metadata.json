@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Ledger",
+  "description": "Personal expense tracker with a local database, monthly summary graph, and full entry history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

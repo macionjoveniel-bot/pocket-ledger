@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Release signing (never commit keys/credentials)
+android/keystore.properties
+android/app/*.jks
+android/app/*.keystore
